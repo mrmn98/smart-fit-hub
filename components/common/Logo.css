@@ -1,0 +1,44 @@
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-s {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--primary-purple);
+  background: linear-gradient(135deg, #8B5FBF, #6A4C93);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.smart {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.fit-hub {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* RTL Support */
+[dir="rtl"] .logo-text {
+  text-align: right;
+}

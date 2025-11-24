@@ -1,0 +1,32 @@
+:root[data-theme="light"] {
+  /* رنگ‌های اصلی بنفش */
+  --primary-purple: #8B5FBF;
+  --secondary-purple: #6A4C93;
+  --light-purple: #B39DDB;
+  --accent-purple: #7E57C2;
+  
+  /* رنگ‌های زمینه */
+  --background: #F5F7FA;
+  --card-bg: #FFFFFF;
+  --card-hover: #F8F9FA;
+  
+  /* رنگ‌های متن */
+  --text-primary: #2D3748;
+  --text-secondary: #4A5568;
+  --text-muted: #718096;
+  
+  /* رنگ‌های border و shadow */
+  --border-color: #E2E8F0;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  
+  /* رنگ‌های وضعیت */
+  --success: #48BB78;
+  --warning: #ED8936;
+  --error: #F56565;
+  --info: #4299E1;
+}
+
+body[data-theme="light"] {
+  background-color: var(--background);
+  color: var(--text-primary);
+}
